@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AppDeployBeaver: manage persistent Windows 11 desktops</title>
+  <meta name="description" content="Roll out software, settings, scripts and Windows updates to persistent Windows 11 desktops in Omnissa Horizon, and see which desktops need attention.">
+  <link rel="canonical" href="https://deploybeaver.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AppDeployBeaver">
+  <meta property="og:description" content="Manage persistent Windows 11 desktops in Omnissa Horizon.">
+  <meta property="og:url" content="https://deploybeaver.com/">
+  <meta name="theme-color" content="#12303b">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="/"><img src="favicon.svg" alt="" width="32" height="32">AppDeployBeaver</a>
+      <nav aria-label="Main">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#updates">Updates</a>
+      </nav>
+    </div>
+    <div class="wrap hero">
+      <div class="pitch">
+        <h1>Keep every persistent desktop the way you want it</h1>
+        <p>AppDeployBeaver rolls out software, settings, scripts and Windows updates to persistent Windows 11 desktops in Omnissa Horizon. It then shows you which ones need attention.</p>
+        <p class="actions"><a class="button" href="#features">See what it does</a><a class="quiet" href="https://github.com/deploybeaver">Updates on GitHub</a></p>
+      </div>
+      <figure class="rollout">
+        <img class="beaver" src="favicon.svg" alt="The AppDeployBeaver logo: a beaver whose nose is an arrow pointing down" width="132" height="132">
+        <div class="panel">
+          <p class="task"><strong>Install Notepad++</strong><span>Device group: Finance</span></p>
+          <ul>
+            <li><b>FIN-W11-01</b><span class="ok">Installed</span></li>
+            <li><b>FIN-W11-02</b><span class="ok">Installed</span></li>
+            <li><b>FIN-W11-03</b><span class="warn">Waiting until the user signs out</span></li>
+            <li><b>FIN-W11-04</b><span class="idle">Switched off, installs at next start</span></li>
+          </ul>
+        </div>
+        <figcaption>Example of a rollout to one device group</figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="features" class="wrap">
+      <h2>What it can do</h2>
+
+      <div class="group">
+        <h3>Roll out</h3>
+        <dl>
+          <div><dt>Software</dt><dd>Install or remove MSI and EXE packages, winget packages and Evergreen apps. The server can download the installers, so desktops need no internet access.</dd></div>
+          <div><dt>Settings and files</dt><dd>Set registry values, create folders with NTFS permissions, copy files and run PowerShell scripts.</dd></div>
+          <div><dt>Windows updates</dt><dd>See which updates are missing and install them through update rings, from Microsoft or your own WSUS server.</dd></div>
+          <div><dt>Packages</dt><dd>Combine steps, conditions and restarts into one task with one result.</dd></div>
+          <div><dt>Baselines</dt><dd>Define what a device group should look like. Prepare changes first, then apply them together.</dd></div>
+        </dl>
+      </div>
+
+      <div class="group">
+        <h3>Stay in control</h3>
+        <dl>
+          <div><dt>Careful rollouts</dt><dd>Use maintenance windows, limit how many desktops go at once, or wait until nobody is signed in. A rollout pauses by itself when too many desktops fail.</dd></div>
+          <div><dt>Compliance checks</dt><dd>Check regularly whether desktops still match their baseline, and repair the ones that do not.</dd></div>
+          <div><dt>Direct actions</dt><dd>Restart or shut down a desktop, sign out users, send them a message, or start, stop and restart a service.</dd></div>
+        </dl>
+      </div>
+
+      <div class="group">
+        <h3>Know what is going on</h3>
+        <dl>
+          <div><dt>Inventory</dt><dd>Search installed software, services, local administrators, certificates and hardware. Spot outdated versions and software that is out of support.</dd></div>
+          <div><dt>Sign-in times</dt><dd>See how long signing in takes and which phase is slow, from the user profile to Group Policy.</dd></div>
+          <div><dt>Health</dt><dd>Follow CPU, memory and disk use, and important Windows events for each desktop.</dd></div>
+          <div><dt>Alerts</dt><dd>Get a message in Microsoft Teams when a disk fills up, a rollout pauses or a certificate is about to expire.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="how" class="band">
+      <div class="wrap">
+        <h2>How it works</h2>
+        <ol>
+          <li><h3>You create a task</h3><p>Use the admin page to choose what to roll out, and to which desktops: one, a device group or all of them.</p></li>
+          <li><h3>The server signs it</h3><p>The server runs in your own network. It adds a digital signature, so a task that was changed along the way is refused.</p></li>
+          <li><h3>The desktop collects it</h3><p>A small agent on each desktop fetches its own work. A desktop that was switched off catches up when it starts, and you open no inbound ports for it.</p></li>
+        </ol>
+        <p class="note">Administrators sign in with Active Directory as reader, operator or administrator. The audit log records who changed what. The admin page is available in English and Dutch.</p>
+      </div>
+    </section>
+
+    <section id="updates" class="wrap updates">
+      <h2>Updates</h2>
+      <p>New versions of AppDeployBeaver will be published on GitHub. There is no public download yet.</p>
+      <p><a class="button" href="https://github.com/deploybeaver">Open DeployBeaver on GitHub</a></p>
+      <p>Questions? Write to <a href="mailto:support@deploybeaver.com">support@deploybeaver.com</a>.</p>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>AppDeployBeaver is an independent product and is not affiliated with Omnissa or Microsoft. Product names are trademarks of their owners.</p>
+  </footer>
+</body>
+</html>
