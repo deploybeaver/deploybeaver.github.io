@@ -70,13 +70,24 @@ dd { margin: 2px 0 0; color: var(--muted); }
 .band li p, .note { color: var(--muted); }
 .note { max-width: 44em; }
 
-.updates { padding: 72px 0; }
-.updates p { margin-top: 18px; }
+/* Download: the button with the latest version, then the four install steps */
+.download { padding: 72px 0; }
+.get { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 64px; margin-top: 28px; }
+.get .lead { font-size: 19px; max-width: 30em; }
+.get .actions { margin-top: 24px; }
+.release, .more, .contact { color: var(--muted); }
+.release { margin-top: 16px; font-size: 15px; max-width: 34em; }
+.steps { margin: 14px 0 0; padding-left: 1.4em; }
+.steps li { margin-top: 8px; padding-left: 4px; }
+.steps li::marker { font-family: var(--display); font-weight: 600; color: var(--accent); }
+.more { margin-top: 14px; }
+.contact { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--border); }
+code { font: 0.9em Consolas, "Cascadia Mono", monospace; background: var(--panel); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; }
 footer { padding: 24px 0 40px; border-top: 1px solid var(--border); color: var(--muted); font-size: 14px; }
 
 @media (max-width: 860px) {
   .hero { grid-template-columns: 1fr; gap: 48px; padding: 28px 0 56px; }
-  .group, .band ol { grid-template-columns: 1fr; }
+  .group, .band ol, .get { grid-template-columns: 1fr; }
   .band ol { gap: 32px; }
 }
 @media (max-width: 600px) { dl { grid-template-columns: 1fr; } .bar nav { gap: 18px; } }

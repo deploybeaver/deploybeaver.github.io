@@ -22,14 +22,14 @@
       <nav aria-label="Main">
         <a href="#features">Features</a>
         <a href="#how">How it works</a>
-        <a href="#updates">Updates</a>
+        <a href="#download">Download</a>
       </nav>
     </div>
     <div class="wrap hero">
       <div class="pitch">
         <h1>Keep every persistent desktop the way you want it</h1>
         <p>AppDeployBeaver rolls out software, settings, scripts and Windows updates to persistent Windows 11 desktops in Omnissa Horizon. It then shows you which ones need attention.</p>
-        <p class="actions"><a class="button" href="#features">See what it does</a><a class="quiet" href="https://github.com/deploybeaver">Updates on GitHub</a></p>
+        <p class="actions"><a class="button" href="#download">Download</a><a class="quiet" href="#features">See what it does</a></p>
       </div>
       <figure class="rollout">
         <img class="beaver" src="favicon.svg" alt="The AppDeployBeaver logo: a beaver whose nose is an arrow pointing down" width="132" height="132">
@@ -94,16 +94,32 @@
       </div>
     </section>
 
-    <section id="updates" class="wrap updates">
-      <h2>Updates</h2>
-      <p>New versions of AppDeployBeaver will be published on GitHub. There is no public download yet.</p>
-      <p><a class="button" href="https://github.com/deploybeaver">Open DeployBeaver on GitHub</a></p>
-      <p>Questions? Write to <a href="mailto:support@deploybeaver.com">support@deploybeaver.com</a>.</p>
+    <section id="download" class="wrap download">
+      <h2>Download</h2>
+      <div class="get">
+        <div>
+          <p class="lead">One zip with the server, the agent and the install scripts. Every new server runs a free 14-day trial with all features.</p>
+          <p class="actions"><a class="button" id="download-link" href="https://github.com/deploybeaver/AppDeployBeaver/releases/latest">Download the latest version</a></p>
+          <p class="release" id="download-info">Release notes and earlier versions are on <a href="https://github.com/deploybeaver/AppDeployBeaver/releases">GitHub</a>.</p>
+        </div>
+        <div>
+          <h3>Install</h3>
+          <ol class="steps">
+            <li>Install the <a href="https://dotnet.microsoft.com/download/dotnet/10.0">ASP.NET Core Runtime 10 Hosting Bundle</a> on a Windows Server.</li>
+            <li>Unblock the zip (<code>Unblock-File</code>) and extract it.</li>
+            <li>Run <code>Install-AppDeployBeaverServer.ps1</code> as administrator with the DNS name of the server.</li>
+            <li>Open the admin page and install the agent on the desktops from <em>Settings</em>.</li>
+          </ol>
+          <p class="more">All steps are in the <a href="https://github.com/deploybeaver/AppDeployBeaver#install-the-server">README</a>.</p>
+        </div>
+      </div>
+      <p class="contact">For a license, send the site ID from the <em>License</em> page to <a href="mailto:support@deploybeaver.com">support@deploybeaver.com</a>. Questions are welcome there too.</p>
     </section>
   </main>
 
   <footer class="wrap">
     <p>AppDeployBeaver is an independent product and is not affiliated with Omnissa or Microsoft. Product names are trademarks of their owners.</p>
   </footer>
+  <script src="download.js" defer></script>
 </body>
 </html>
