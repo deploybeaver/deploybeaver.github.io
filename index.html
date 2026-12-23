@@ -12,7 +12,7 @@
   <meta property="og:url" content="https://deploybeaver.com/">
   <meta name="theme-color" content="#12303b">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -120,32 +120,34 @@
       <p class="price-note">Prices in euros, excluding VAT. To order, or for a quote in another currency, write to <a href="mailto:support@deploybeaver.com">support@deploybeaver.com</a>.</p>
     </section>
 
-    <section id="download" class="wrap download">
-      <h2>Download</h2>
-      <div class="get">
-        <div>
-          <p class="lead">One zip with the server, the agent and the install scripts. Every new server runs a free 14-day trial with all features.</p>
-          <p class="actions"><a class="button" id="download-link" href="https://github.com/deploybeaver/AppDeployBeaver/releases/latest">Download the latest version</a></p>
-          <p class="release" id="download-info">Release notes and earlier versions are on <a href="https://github.com/deploybeaver/AppDeployBeaver/releases">GitHub</a>.</p>
+    <section id="download" class="band download">
+      <div class="wrap">
+        <h2>Download</h2>
+        <div class="get">
+          <div>
+            <p class="lead">One zip with the server, the agent and the install scripts. Every new server runs a free 14-day trial with all features.</p>
+            <p class="actions"><a class="button" id="download-link" href="https://github.com/deploybeaver/AppDeployBeaver/releases/latest">Download the latest version</a></p>
+            <p class="release" id="download-info">Release notes and earlier versions are on <a href="https://github.com/deploybeaver/AppDeployBeaver/releases">GitHub</a>.</p>
+          </div>
+          <div>
+            <h3>Install</h3>
+            <ol class="steps">
+              <li>Install the <a href="https://dotnet.microsoft.com/download/dotnet/10.0">ASP.NET Core Runtime 10 Hosting Bundle</a> on a Windows Server.</li>
+              <li>Unblock the zip (<code>Unblock-File</code>) and extract it.</li>
+              <li>Run <code>Install-AppDeployBeaverServer.ps1</code> as administrator with the DNS name of the server.</li>
+              <li>Open the admin page and install the agent on the desktops from <em>Settings</em>.</li>
+            </ol>
+            <p class="more">All steps are in the <a href="https://github.com/deploybeaver/AppDeployBeaver#install-the-server">README</a>.</p>
+          </div>
         </div>
-        <div>
-          <h3>Install</h3>
-          <ol class="steps">
-            <li>Install the <a href="https://dotnet.microsoft.com/download/dotnet/10.0">ASP.NET Core Runtime 10 Hosting Bundle</a> on a Windows Server.</li>
-            <li>Unblock the zip (<code>Unblock-File</code>) and extract it.</li>
-            <li>Run <code>Install-AppDeployBeaverServer.ps1</code> as administrator with the DNS name of the server.</li>
-            <li>Open the admin page and install the agent on the desktops from <em>Settings</em>.</li>
-          </ol>
-          <p class="more">All steps are in the <a href="https://github.com/deploybeaver/AppDeployBeaver#install-the-server">README</a>.</p>
-        </div>
+        <p class="contact">For a license, send the site ID from the <em>License</em> page to <a href="mailto:support@deploybeaver.com">support@deploybeaver.com</a>. Questions are welcome there too.</p>
       </div>
-      <p class="contact">For a license, send the site ID from the <em>License</em> page to <a href="mailto:support@deploybeaver.com">support@deploybeaver.com</a>. Questions are welcome there too.</p>
     </section>
   </main>
 
   <footer class="wrap">
     <p>AppDeployBeaver is an independent product and is not affiliated with Omnissa or Microsoft. Product names are trademarks of their owners.</p>
   </footer>
-  <script src="download.js" defer></script>
+  <script src="download.js?v=2" defer></script>
 </body>
 </html>

@@ -63,15 +63,15 @@ dt { font-weight: 600; }
 dd { margin: 2px 0 0; color: var(--muted); }
 
 .band { background: var(--panel); border-block: 1px solid var(--border); padding: 72px 0; }
-.band ol { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin: 36px 0; padding: 0; list-style: none; counter-reset: step; }
-.band li { counter-increment: step; }
-.band li::before { content: counter(step); font: 600 40px/1 var(--display); color: var(--accent); }
-.band li h3 { margin: 10px 0 8px; }
-.band li p, .note { color: var(--muted); }
+#how ol { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin: 36px 0; padding: 0; list-style: none; counter-reset: step; }
+#how li { counter-increment: step; }
+#how li::before { content: counter(step); font: 600 40px/1 var(--display); color: var(--accent); }
+#how li h3 { margin: 10px 0 8px; }
+#how li p, .note { color: var(--muted); }
 .note { max-width: 44em; }
 
 /* Pricing: one price per desktop, then the volume steps */
-.pricing { padding: 72px 0 0; }
+.pricing { padding: 72px 0; }
 .price { display: grid; grid-template-columns: 1fr 1.15fr; gap: 32px 64px; margin-top: 28px; align-items: start; }
 .amount { font-size: 19px; }
 .amount strong { font: 600 56px/1 var(--display); color: var(--accent); margin-right: 6px; }
@@ -84,10 +84,8 @@ dd { margin: 2px 0 0; color: var(--muted); }
 .price thead th { border-top: 0; font-weight: 600; font-size: 14px; color: var(--muted); }
 .price td:nth-child(2) { font-family: var(--display); font-weight: 600; font-size: 18px; white-space: nowrap; }
 .price-note { margin-top: 28px; color: var(--muted); }
-.pricing + .download { margin-top: 72px; border-top: 1px solid var(--border); }
 
 /* Download: the button with the latest version, then the four install steps */
-.download { padding: 72px 0; }
 .get { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 64px; margin-top: 28px; }
 .get .lead { font-size: 19px; max-width: 30em; }
 .get .actions { margin-top: 24px; }
@@ -99,12 +97,13 @@ dd { margin: 2px 0 0; color: var(--muted); }
 .more { margin-top: 14px; }
 .contact { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--border); }
 code { font: 0.9em Consolas, "Cascadia Mono", monospace; background: var(--panel); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; }
-footer { padding: 24px 0 40px; border-top: 1px solid var(--border); color: var(--muted); font-size: 14px; }
+.band code { background: var(--bg); }
+footer { padding: 24px 0 40px; color: var(--muted); font-size: 14px; }
 
 @media (max-width: 860px) {
   .hero { grid-template-columns: 1fr; gap: 48px; padding: 28px 0 56px; }
-  .group, .band ol, .get, .price { grid-template-columns: 1fr; }
-  .band ol { gap: 32px; }
+  .group, #how ol, .get, .price { grid-template-columns: 1fr; }
+  #how ol { gap: 32px; }
 }
 @media (max-width: 600px) { dl { grid-template-columns: 1fr; } .bar nav { gap: 18px; } .price th, .price td { padding: 10px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
